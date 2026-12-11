@@ -18,7 +18,7 @@ from watchdog.events import FileSystemEventHandler
 
 # Environment configuration
 BACKEND_URL = os.getenv("BACKEND_URL", "http://localhost:33003")
-FOLDER = "../apple_health_webservice"
+FOLDER = "../server"
 WATCH_DIR = Path(
     os.getenv(
         "WATCH_DIR",
